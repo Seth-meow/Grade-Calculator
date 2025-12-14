@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "./design.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+</head>
+<body>
+  <div class="container">
+    <h2>STI Grade Calculator</h2>
+
+    <label>Enter Pre-lims Grade:</label>
+    <input type="number" id="prelims">
+    
+    <label>Enter Midterms Grade:</label>
+    <input type="number" id="midterms">
+    
+    <label>Enter Pre-finals Grade:</label>
+    <input type="number" id="prefinals">
+    
+    <label>Enter Finals Grade:</label>
+    <input type="number" id="finals">
+
+    <button onclick="calculate()">Enter</button>
+    <button onclick="reset()">Clear</button>
+
+    <p>Average/GWA: <span id="avg">---</span></p>
+    <p>Grade Scale: <span id="gwa">---</span></p>
+    <p>Result: <span id="result">---</span></p>
+</div>
+    <script src = "./logic.js"></script>
+</body>
+</html>
